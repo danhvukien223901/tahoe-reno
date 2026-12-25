@@ -55,9 +55,7 @@ Thay đổi kịch bản bằng cách sửa dòng `LOSS` ở đầu `tcp\_cwnd\_
 `LOSS = {7: "dup", 13: "timeout"}`.
 
 
-
 ## Kết quả chính
-
 
 
 |Kịch bản|Tahoe (gói/RTT)|Reno (gói/RTT)|
