@@ -26,7 +26,7 @@ Bài giữa kỳ môn Mạng máy tính: Chương trình Python mô phỏng theo
 
 micromamba create -f environment.yml -y
 micromamba activate mang
-python tcp\_cwnd\_gon.py
+python tahoe\_reno.py
 
 **venv + pip:**
 
