@@ -12,7 +12,7 @@ Bài giữa kỳ môn Mạng máy tính: Chương trình Python mô phỏng theo
 
 |File|Nội dung|
 |-|-|
-|`tcp\_cwnd\_gon.py`|**Bản chính**, gọn (khoảng 50 dòng): mô phỏng, in bảng cwnd/ssthresh từng RTT, vẽ đồ thị|
+|`tahoe_reno.py`|**Bản chính**, gọn (khoảng 50 dòng): mô phỏng, in bảng cwnd/ssthresh từng RTT, vẽ đồ thị|
 |`tcp\_cwnd\_sim.py`|Bản mở rộng: thêm kịch bản mất gói ngẫu nhiên, khảo sát ngưỡng dup ACK, xuất CSV và PNG vào `ket\_qua/`|
 |`ket\_qua/`|Đồ thị và bảng CSV dùng trong báo cáo|
 |`environment.yml`|Môi trường micromamba/conda|
@@ -22,15 +22,11 @@ Bài giữa kỳ môn Mạng máy tính: Chương trình Python mô phỏng theo
 
 ## Cài đặt và chạy
 
-
-
 **Micromamba:**
-
 
 micromamba create -f environment.yml -y
 micromamba activate mang
 python tcp\_cwnd\_gon.py
-
 
 **venv + pip:**
 
